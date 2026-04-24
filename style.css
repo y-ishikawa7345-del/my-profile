@@ -1,0 +1,54 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Swiss Design principles: clarity, readability, objectivity */
+html {
+    height: 100%;
+}
+
+body {
+    height: 100%;
+    background-color: #FAFAFA;
+    font-family: 'Inter', 'Noto Sans JP', sans-serif;
+    font-feature-settings: 'kern' 1, 'liga' 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Grid-based layout with mathematical precision */
+main {
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+/* Typography with Swiss precision */
+h1 {
+    color: #111111;
+    font-size: clamp(2.5rem, 8vw, 6rem);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    text-align: center;
+    
+    /* Subtle typographic refinement */
+    font-variant-numeric: lining-nums;
+}
+
+/* Responsive adjustments maintaining Swiss grid principles */
+@media (max-width: 768px) {
+    h1 {
+        font-size: clamp(2rem, 12vw, 4rem);
+    }
+}
+
+/* Focus states for accessibility */
+h1:focus {
+    outline: 2px solid #111111;
+    outline-offset: 4px;
+}
